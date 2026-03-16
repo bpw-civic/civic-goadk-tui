@@ -1,0 +1,21 @@
+# Binaries (root only, not cmd/ sources)
+/civic
+/civic-agent
+*.exe
+
+# Environment
+.env
+
+# Logs
+civic-agent.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
